@@ -2805,8 +2805,8 @@ sed -i.bak -e 's/a/b/' -e 's/c/d/' file.txt
 
 ---
 
-## Day 273 / 1000 — Day 18 / 30: AWK Core Architecture & Record Processing
-- **Date:** November 30, 2026 (Calendar: November 29, 2026 (Sunday))
+## Day 273 / 1000 — Day 17 / 30: AWK Core Architecture & Record Processing
+- **Date:** November 29, 2026 (Calendar: November 29, 2026 (Sunday))
 
 ```text
                            The AWK Program Execution Pipeline
@@ -2968,7 +2968,7 @@ END {
 
 # ==========================================
 # Process Resource Monitor
-# Day 18/30 - AWK Core Architecture
+# Day 17/30 - AWK Core Architecture
 # Day 273/1000 - Cloud Infrastructure Journey
 # ==========================================
 

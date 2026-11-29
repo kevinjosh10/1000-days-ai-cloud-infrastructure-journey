@@ -169,14 +169,14 @@ By completing this session, I will:
 
 ---
 
-## Day 273 / 1000 — Day 18 / 30: AWK Core Architecture & Record Processing
-- **Date:** November 30, 2026 (Calendar: November 29, 2026 (Sunday))
+## Day 273 / 1000 — Day 17 / 30: AWK Core Architecture & Record Processing
+- **Date:** November 29, 2026 (Calendar: November 29, 2026 (Sunday))
 - **Duration:** 2 Hours
 - **1000-Day Journey:** Day 273 / 1000 (**27.3%**)
-- **Track Progress:** Day 18 / 30 (**Mastering Shell Scripting — Week 11**)
+- **Track Progress:** Day 17 / 30 (**Mastering Shell Scripting — Week 11**)
 - **Week:** 11 — Text Processing, Regular Expressions, Sed & Awk
 - **Focus:** AWK Core Architecture, Execution Phases (`BEGIN`, Pattern/Action, `END`), Record and Field Variables, Separators (`FS`, `OFS`, `RS`), Formatted Printing (`printf`), and Linux Process Telemetry (`ps aux`)
-- **Project:** `18_ps_resource_monitor.sh`
+- **Project:** `17_ps_resource_monitor.sh`
 
 ### Objective & Goals
 On Days 271 and 272, we mastered pattern discovery with `grep` and non-interactive stream transformation with `sed`. While `grep` filters lines and `sed` mutates character streams, enterprise cloud engineering requires the capability to treat unstructured terminal outputs and system telemetry as **structured tabular databases**.
@@ -196,7 +196,7 @@ By completing this session, I will:
 - Format tabular dashboards using `printf` conversion specifiers and field-width modifiers.
 - Formulate arithmetic and boolean filter expressions to calculate aggregate, average, and peak metrics.
 - Parse standard Linux process streams (`ps aux`), isolating CPU and memory hogs.
-- Engineer, validate, and execute `18_ps_resource_monitor.sh` with robust pipeline failure detection (`PIPESTATUS[0]`) and variable injection (`-v`).
+- Engineer, validate, and execute `17_ps_resource_monitor.sh` with robust pipeline failure detection (`PIPESTATUS[0]`) and variable injection (`-v`).
 - Solve all practical exercises, answer technical interview questions, and establish real-world AI cloud infrastructure connections.
 
 ---

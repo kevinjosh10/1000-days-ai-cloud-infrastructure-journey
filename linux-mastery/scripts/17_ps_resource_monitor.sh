@@ -2,7 +2,7 @@
 
 # ==========================================
 # Process Resource Monitor
-# Day 18/30 - AWK Core Architecture
+# Day 17/30 - AWK Core Architecture
 # Day 273/1000 - Cloud Infrastructure Journey
 # ==========================================
 

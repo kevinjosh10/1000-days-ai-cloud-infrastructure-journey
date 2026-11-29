@@ -45,10 +45,10 @@
 - **Focus:** Stream Editor (`sed`), Pattern Space vs. Hold Space, Addressing Schemes, Custom Delimiters, In-Place File Mutation (`sed -i`), and Automated Configuration Sanitization
 - **Project:** `16_config_sanitizer.sh`
 
-## Day 273 / 1000 — Day 18 / 30: AWK Core Architecture & Record Processing
-- **Date:** November 30, 2026 (Calendar: November 29, 2026 (Sunday))
+## Day 273 / 1000 — Day 17 / 30: AWK Core Architecture & Record Processing
+- **Date:** November 29, 2026 (Calendar: November 29, 2026 (Sunday))
 - **1000-Day Journey:** Day 273 / 1000 (**27.3%**)
-- **Track Progress:** Day 18 / 30 (**Mastering Shell Scripting — Week 11**)
+- **Track Progress:** Day 17 / 30 (**Mastering Shell Scripting — Week 11**)
 - **Focus:** AWK Core Architecture, Execution Phases (`BEGIN`, Pattern/Action, `END`), Record and Field Variables, Separators (`FS`, `OFS`, `RS`), Formatted Printing (`printf`), and Linux Process Telemetry (`ps aux`)
-- **Project:** `18_ps_resource_monitor.sh`
+- **Project:** `17_ps_resource_monitor.sh`
 

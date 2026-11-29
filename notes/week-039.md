@@ -4103,8 +4103,8 @@ sed -i.bak -e 's/a/b/' -e 's/c/d/' file.txt
 
 ---
 
-## Day 273 / 1000 — Day 18 / 30: AWK Core Architecture & Record Processing
-**Date:** November 30, 2026 (Calendar: November 29, 2026 (Sunday))
+## Day 273 / 1000 — Day 17 / 30: AWK Core Architecture & Record Processing
+**Date:** November 29, 2026 (Calendar: November 29, 2026 (Sunday))
 
 ---
 
@@ -4127,7 +4127,7 @@ By completing this session, I will:
 - Format tabular dashboards using `printf` conversion specifiers and field-width modifiers.
 - Formulate arithmetic and boolean filter expressions to calculate aggregate, average, and peak metrics.
 - Parse standard Linux process streams (`ps aux`), isolating CPU and memory hogs.
-- Engineer, validate, and execute `18_ps_resource_monitor.sh` with robust pipeline failure detection (`PIPESTATUS[0]`) and variable injection (`-v`).
+- Engineer, validate, and execute `17_ps_resource_monitor.sh` with robust pipeline failure detection (`PIPESTATUS[0]`) and variable injection (`-v`).
 - Solve all practical exercises, answer technical interview questions, and establish real-world AI cloud infrastructure connections.
 
 ---
@@ -4403,10 +4403,10 @@ END {
 
 ---
 
-# 8. Practical Project — `18_ps_resource_monitor.sh`
+# 8. Practical Project — `17_ps_resource_monitor.sh`
 
 **Project Name:** Linux Process Resource Monitor & Telemetry Auditor  
-**Script Path:** [`linux-mastery/scripts/18_ps_resource_monitor.sh`](file:///c:/Users/ADMIN/OneDrive/Desktop/1000-days-ai-cloud-infrastructure-journey/linux-mastery/scripts/18_ps_resource_monitor.sh)  
+**Script Path:** [`linux-mastery/scripts/17_ps_resource_monitor.sh`](file:///c:/Users/ADMIN/OneDrive/Desktop/1000-days-ai-cloud-infrastructure-journey/linux-mastery/scripts/17_ps_resource_monitor.sh)  
 **Supporting Telemetry Fixture:** [`linux-mastery/scripts/sample_ps_aux.txt`](file:///c:/Users/ADMIN/OneDrive/Desktop/1000-days-ai-cloud-infrastructure-journey/linux-mastery/scripts/sample_ps_aux.txt)
 
 ### Architecture & Key Features
@@ -4427,7 +4427,7 @@ END {
 
 # ==========================================
 # Process Resource Monitor
-# Day 18/30 - AWK Core Architecture
+# Day 17/30 - AWK Core Architecture
 # Day 273/1000 - Cloud Infrastructure Journey
 # ==========================================
 
@@ -4768,13 +4768,13 @@ awk '{ printf "%-15s : %6.2f%%\n", $1, $2 }'     # Aligned columns with printf
 - [x] Mastered formatted tabular output using `printf`.
 - [x] Performed arithmetic calculations, sums, and averages on streaming records.
 - [x] Parsed Linux process tables (`ps aux`) and evaluated CPU/MEM thresholds.
-- [x] Engineered `18_ps_resource_monitor.sh` with pipeline validation (`PIPESTATUS[0]`).
+- [x] Engineered `17_ps_resource_monitor.sh` with pipeline validation (`PIPESTATUS[0]`).
 - [x] Created `sample_ps_aux.txt` and `servers.txt` test fixtures.
 - [x] Solved all 4 hands-on exercises and answered technical interview questions.
 
 ---
 
-# 14. Tomorrow's Preview — Day 19 / 30
+# 14. Tomorrow's Preview — Day 18 / 30
 
 **Advanced AWK — Associative Arrays, Multi-File Correlation & Report Generation**
 - Harnessing AWK associative arrays (hash maps) for frequency counting and grouping.
