@@ -1,0 +1,4 @@
+server01 running 45 2048
+server02 stopped 10 1024
+server03 running 85 4096
+server04 running 25 8192
