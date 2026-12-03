@@ -1,0 +1,65 @@
+========================================================
+          INFRASTRUCTURE LOG ANALYSIS ENGINE            
+========================================================
+Log Source   : projects/21_log_analyzer/access.log
+Generated At : 2026-12-03 23:59:17
+--------------------------------------------------------
+
+[1] HTTP STATUS DISTRIBUTION
+--------------------------------------------------------
+Total Valid Requests : 20
+Malformed Records    : 1
+2xx (Success)        : 12 (60.00%)
+3xx (Redirect)       : 1 (5.00%)
+4xx (Client Error)   : 5 (25.00%)
+5xx (Server Error)   : 2 (10.00%)
+Combined Error Rate  : 35.00%
+
+[2] TOP 10 REQUESTING IP ADDRESSES
+--------------------------------------------------------
+      6 203.0.113.25
+      3 203.0.113.26
+      2 203.0.113.30
+      2 203.0.113.29
+      2 203.0.113.28
+      2 203.0.113.27
+      1 203.0.113.33
+      1 203.0.113.32
+      1 203.0.113.31
+
+[3] TOP 10 REQUESTED URLs
+--------------------------------------------------------
+      4 /api/users
+      4 /api/products
+      3 /api/orders
+      2 /missing-page
+      2 /api/login
+      1 /wp-login.php
+      1 /legacy-v1
+      1 /api/health
+      1 /api/checkout
+      1 /admin/config
+
+[4] 404 NOT FOUND ENDPOINTS
+--------------------------------------------------------
+      2 /missing-page
+      1 /wp-login.php
+      1 /admin/config
+
+[5] RESPONSE TIME & LATENCY PERCENTILES
+--------------------------------------------------------
+Samples Analyzed : 20
+Average Latency  : 0.3035 s
+Maximum Latency  : 2.1500 s
+p50 (Median)     : 0.1250 s
+p95 Latency      : 1.2500 s
+p99 Latency      : 2.1500 s
+
+[6] PEAK TRAFFIC WINDOWS (BY HOUR)
+--------------------------------------------------------
+      6 14:00-14:59
+      5 11:00-11:59
+      5 10:00-10:59
+      4 15:00-15:59
+
+========================================================

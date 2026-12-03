@@ -18,6 +18,7 @@ dist/
 *.log
 !linux-mastery/scripts/sample_auth.log
 !linux-mastery/scripts/sample_access.log
+!projects/21_log_analyzer/access.log
 
 # OS files
 .DS_Store
