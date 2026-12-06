@@ -1,0 +1,4 @@
+# Critical Configuration Files for File Integrity Monitoring (FIM)
+test_system/ssh.conf
+test_system/server.conf
+test_system/firewall.conf
