@@ -1,0 +1,39 @@
+name: Bash Lint and Test
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'projects/production-bash-toolkit/**'
+      - '.github/workflows/bash-lint-and-test.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'projects/production-bash-toolkit/**'
+
+permissions:
+  contents: read
+
+jobs:
+  quality-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck bats
+
+      - name: Run ShellCheck
+        run: |
+          find projects/production-bash-toolkit -type f -name "*.sh" -print0 |
+            xargs -0 -r shellcheck -x -S style
+
+      - name: Run Bats tests
+        run: |
+          bats projects/production-bash-toolkit/tests/
