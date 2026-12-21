@@ -1,0 +1,12 @@
+{
+  "name": "node-express-cached",
+  "version": "1.0.0",
+  "description": "Dependency-first cached Express API for Docker Day 9/30",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
