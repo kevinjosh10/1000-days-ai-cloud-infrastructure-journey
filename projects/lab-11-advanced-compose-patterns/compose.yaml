@@ -1,0 +1,80 @@
+x-common: &common
+  restart: unless-stopped
+  networks:
+    - app-network
+
+services:
+  backend:
+    <<: *common
+    build:
+      context: ./backend
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      DATABASE_HOST: db
+      DATABASE_NAME: ${DB_NAME:-cloudapp}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    develop:
+      watch:
+        - action: sync
+          path: ./backend/app
+          target: /app/app
+        - action: rebuild
+          path: ./backend/requirements.txt
+
+  db:
+    <<: *common
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${DB_NAME:-cloudapp}
+      POSTGRES_USER: ${DB_USER:-clouduser}
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets:
+      - db_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-clouduser} -d ${DB_NAME:-cloudapp}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  adminer:
+    image: adminer
+    profiles:
+      - debug
+    ports:
+      - "127.0.0.1:8080:8080"
+    networks:
+      - app-network
+
+  prometheus:
+    image: prom/prometheus
+    profiles:
+      - monitoring
+    ports:
+      - "127.0.0.1:9090:9090"
+    networks:
+      - app-network
+
+  grafana:
+    image: grafana/grafana
+    profiles:
+      - monitoring
+    ports:
+      - "127.0.0.1:3000:3000"
+    networks:
+      - app-network
+
+volumes:
+  postgres_data:
+
+networks:
+  app-network:
+
+secrets:
+  db_password:
+    file: ./secrets/db_password.txt
